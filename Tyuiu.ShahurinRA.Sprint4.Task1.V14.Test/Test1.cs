@@ -6,7 +6,7 @@ public sealed class Test1
     [TestMethod]
     public void Calculation_ReturnsExpectedResult()
     {
-        Console.WriteLine("Введите 13 целых чисел (1..8), разделённых пробелами или запятыми:"); int[] array = ReadValues(13);
+        int[] array = { 1, 5, 3, 6, 5, 4, 8, 6, 8, 4, 2, 3, 1 };
         Assert.AreEqual(18, new DataService().Calculate(array));
     }
 }
